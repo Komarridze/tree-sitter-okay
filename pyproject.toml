@@ -1,0 +1,30 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = [ "setuptools>=62.4.0", "wheel" ]
+
+[project]
+authors = [ { email = "komarridze@wastedbit.com", name = "Oleksandr Zhdanov" } ]
+classifiers = [
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Linguistic",
+  "Typing :: Typed",
+]
+description = "Grammar parser for the okay? programming language."
+keywords = [ "incremental", "parsing", "tree-sitter", "okp" ]
+license.text = "MIT"
+name = "tree-sitter-okp"
+readme = "README.md"
+requires-python = ">=3.10"
+version = "0.1.0"
+
+[project.urls]
+Funding = ""
+Homepage = "https://github.com/Komarridze/tree-sitter-okay.git"
+
+[project.optional-dependencies]
+core = [ "tree-sitter~=0.24" ]
+
+[tool.cibuildwheel]
+build = "cp310-*"
+build-frontend = "build"

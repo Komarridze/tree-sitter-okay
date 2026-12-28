@@ -1,0 +1,47 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "okp",
+      "camelcase": "OkayParser",
+      "title": "Okay? TS Parser",
+      "scope": "source.ay",
+      "file-types": [
+        "ok",
+        "okay",
+        "k",
+        "itempl",
+        "ay",
+        "kite"
+      ],
+      "injection-regex": "^okp$",
+      "class-name": "TreeSitterOkp"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Grammar parser for the okay? programming language.",
+    "authors": [
+      {
+        "name": "Oleksandr Zhdanov",
+        "email": "komarridze@wastedbit.com",
+        "url": "https://github.com/Komarridze"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Komarridze/tree-sitter-okay.git",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": false,
+    "java": false,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}
